@@ -12,14 +12,17 @@
 
 ## About HyperionX
 
-HyperionX LLC is a trading technology company based in Sheridan, Wyoming. The company was formed on July 23, 2025, by quantitative traders with more than 20 years of market experience.
-
-We develop software for market analysis, quantitative research, and trading, with agentic AI built into the workspace. Our platforms serve traders working across futures and crypto markets.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/frost-about-mobile.png">
+  <img src="assets/frost-about.png" alt="HyperionX LLC is a trading technology company based in Sheridan, Wyoming. The company was formed on July 23, 2025, by quantitative traders with more than 20 years of market experience. We develop software for market analysis, quantitative research, and trading, with agentic AI built into the workspace. Our platforms serve traders working across futures and crypto markets." width="1200">
+</picture>
 
 ## Our platforms
 
-- **HyperionX Desktop** is our Windows terminal for market analysis, quantitative research, and trading workflows.
-- **HyperionX Web Trading** brings our trading workspace to desktop and mobile browsers.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/frost-platforms-mobile.png">
+  <img src="assets/frost-platforms.png" alt="HyperionX Desktop is our Windows terminal for market analysis, quantitative research, and trading workflows. HyperionX Web Trading brings our trading workspace to desktop and mobile browsers." width="1200">
+</picture>
 
 <p>
   <a href="https://www.hyperionx.trading/trading"><img src="assets/button-open-web-trading.png" width="156" alt="Open Web Trading"></a>
